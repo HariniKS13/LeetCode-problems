@@ -10,6 +10,7 @@ For reference!
 | [0011-container-with-most-water](https://github.com/HariniKS13/LeetCode-problems/tree/main/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HariniKS13/LeetCode-problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/HariniKS13/LeetCode-problems/tree/main/0027-remove-element/) | Easy |
+| [0046-permutations](https://github.com/HariniKS13/LeetCode-problems/tree/main/0046-permutations/) | Medium |
 | [0075-sort-colors](https://github.com/HariniKS13/LeetCode-problems/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/HariniKS13/LeetCode-problems/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/HariniKS13/LeetCode-problems/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -164,4 +165,8 @@ For reference!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0437-path-sum-iii](https://github.com/HariniKS13/LeetCode-problems/tree/main/0437-path-sum-iii/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0046-permutations](https://github.com/HariniKS13/LeetCode-problems/tree/main/0046-permutations/) | Medium |
 <!---LeetCode Topics End-->
