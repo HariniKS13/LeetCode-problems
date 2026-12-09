@@ -13,6 +13,7 @@ For reference!
 | [0027-remove-element](https://github.com/HariniKS13/LeetCode-problems/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/HariniKS13/LeetCode-problems/tree/main/0035-search-insert-position/) | Easy |
 | [0046-permutations](https://github.com/HariniKS13/LeetCode-problems/tree/main/0046-permutations/) | Medium |
+| [0066-plus-one](https://github.com/HariniKS13/LeetCode-problems/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/HariniKS13/LeetCode-problems/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/HariniKS13/LeetCode-problems/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/HariniKS13/LeetCode-problems/tree/main/0088-merge-sorted-array/) | Easy |
@@ -52,6 +53,7 @@ For reference!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/HariniKS13/LeetCode-problems/tree/main/0009-palindrome-number/) | Easy |
+| [0066-plus-one](https://github.com/HariniKS13/LeetCode-problems/tree/main/0066-plus-one/) | Easy |
 | [0189-rotate-array](https://github.com/HariniKS13/LeetCode-problems/tree/main/0189-rotate-array/) | Medium |
 | [0486-predict-the-winner](https://github.com/HariniKS13/LeetCode-problems/tree/main/0486-predict-the-winner/) | Medium |
 ## Two Pointers
