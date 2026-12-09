@@ -11,6 +11,7 @@ For reference!
 | [0014-longest-common-prefix](https://github.com/HariniKS13/LeetCode-problems/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HariniKS13/LeetCode-problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/HariniKS13/LeetCode-problems/tree/main/0027-remove-element/) | Easy |
+| [0035-search-insert-position](https://github.com/HariniKS13/LeetCode-problems/tree/main/0035-search-insert-position/) | Easy |
 | [0046-permutations](https://github.com/HariniKS13/LeetCode-problems/tree/main/0046-permutations/) | Medium |
 | [0075-sort-colors](https://github.com/HariniKS13/LeetCode-problems/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/HariniKS13/LeetCode-problems/tree/main/0078-subsets/) | Medium |
@@ -128,6 +129,7 @@ For reference!
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/HariniKS13/LeetCode-problems/tree/main/0035-search-insert-position/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/HariniKS13/LeetCode-problems/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/HariniKS13/LeetCode-problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0704-binary-search](https://github.com/HariniKS13/LeetCode-problems/tree/main/0704-binary-search/) | Easy |
