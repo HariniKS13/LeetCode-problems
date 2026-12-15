@@ -43,6 +43,7 @@ For reference!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/HariniKS13/LeetCode-problems/tree/main/0001-two-sum/) | Easy |
+| [0013-roman-to-integer](https://github.com/HariniKS13/LeetCode-problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/HariniKS13/LeetCode-problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0169-majority-element](https://github.com/HariniKS13/LeetCode-problems/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/HariniKS13/LeetCode-problems/tree/main/0217-contains-duplicate/) | Easy |
@@ -53,6 +54,7 @@ For reference!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/HariniKS13/LeetCode-problems/tree/main/0009-palindrome-number/) | Easy |
+| [0013-roman-to-integer](https://github.com/HariniKS13/LeetCode-problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/HariniKS13/LeetCode-problems/tree/main/0066-plus-one/) | Easy |
 | [0189-rotate-array](https://github.com/HariniKS13/LeetCode-problems/tree/main/0189-rotate-array/) | Medium |
 | [0486-predict-the-winner](https://github.com/HariniKS13/LeetCode-problems/tree/main/0486-predict-the-winner/) | Medium |
@@ -100,6 +102,7 @@ For reference!
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/HariniKS13/LeetCode-problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/HariniKS13/LeetCode-problems/tree/main/0014-longest-common-prefix/) | Easy |
 | [0125-valid-palindrome](https://github.com/HariniKS13/LeetCode-problems/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/HariniKS13/LeetCode-problems/tree/main/0151-reverse-words-in-a-string/) | Medium |
